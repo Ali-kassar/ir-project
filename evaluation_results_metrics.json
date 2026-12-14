@@ -1,0 +1,16 @@
+{
+  "n": 1258,
+  "retriever": "e5",
+  "retrieval_eval_ks": [
+    3,
+    10,
+    100,
+    1000
+  ],
+  "retrieval_eval_max_k": 1000,
+  "entity_recall@3": 0.028010996085458872,
+  "entity_recall@10": 0.07359289781378206,
+  "entity_recall@100": 0.23231496084004727,
+  "entity_recall@1000": 0.47129825071912207,
+  "entity_recall": 0.47129825071912207
+}
