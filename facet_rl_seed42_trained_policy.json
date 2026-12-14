@@ -1,0 +1,130 @@
+{
+  "protocol": {
+    "split": "wiki2-validation-sha256-mod5-v1",
+    "seed": 42,
+    "top_k": 3,
+    "max_iter": 20,
+    "recall_reward_weight": 0.25,
+    "exact_match_reward_weight": 1.0,
+    "controller_action_design": "keep_vs_question_facets_v1",
+    "facet_schema": "phase2-facet-queries-v1",
+    "controller_state_schema": "phase3-progress-state-v1",
+    "controller_learning_schema": "phase4-same-prefix-pairwise-v1",
+    "counterfactual_weight": 0.5,
+    "counterfactual_probes_per_question": 1,
+    "intrinsic_reward_schema": "phase5-lexical-progress-v1",
+    "facet_coverage_weight": 0.05,
+    "answerability_weight": 0.05,
+    "credit_assignment_schema": "phase6-episodic-credit-v1",
+    "credit_assignment": "monte_carlo",
+    "reward_aggregation": "additive",
+    "residual_beta": 1.0,
+    "alpha": 0.2,
+    "gamma": 0.9,
+    "queries_sha256": "acc5426e7503f7c0c1d072e4267268daacd9529ebc21a679a3ce4504ac5912af",
+    "qrels_sha256": "2b2dd58384c63e1182c4b255a05a6aa92d98c84c5535154d9148b5edd9939a76"
+  },
+  "updates": 1009,
+  "values": {
+    "p3|stage=early|repeat=0|overlap=low|stuck=0|facets=unplanned": {
+      "keep": 0.01425831629420706,
+      "facet": -0.0022480876637175143
+    },
+    "p3|stage=early|repeat=0|overlap=low|stuck=0|facets=available": {
+      "keep": 0.00028331222101178177,
+      "facet": 0.022081909468117604
+    },
+    "p3|stage=late|repeat=1|overlap=low|stuck=0|facets=available": {
+      "facet": 0.0031566507297996803,
+      "keep": 0.0
+    },
+    "p3|stage=early|repeat=1|overlap=low|stuck=0|facets=available": {
+      "keep": 0.004786871851100612,
+      "facet": 0.0140824243648
+    },
+    "p3|stage=late|repeat=1|overlap=high|stuck=0|facets=available": {
+      "keep": 0.0
+    },
+    "p3|stage=early|repeat=0|overlap=high|stuck=0|facets=available": {
+      "keep": 0.022056929540950215,
+      "facet": 0.012473939432533332
+    },
+    "p3|stage=early|repeat=1|overlap=low|stuck=0|facets=unplanned": {
+      "keep": 0.002956340170791316,
+      "facet": 0.00848819280164562
+    },
+    "p3|stage=late|repeat=0|overlap=low|stuck=0|facets=available": {
+      "facet": 0.018764362882504576,
+      "keep": 0.007941920400472596
+    },
+    "p3|stage=early|repeat=0|overlap=high|stuck=0|facets=unplanned": {
+      "keep": 0.010491335214255276,
+      "facet": 0.01056617084666146
+    },
+    "p3|stage=late|repeat=0|overlap=high|stuck=1|facets=unplanned": {
+      "keep": 0.011950063219230436,
+      "facet": 6.666666697852097e-11
+    },
+    "p3|stage=late|repeat=0|overlap=high|stuck=0|facets=unplanned": {
+      "keep": 0.009294117647058822,
+      "facet": -0.003676470588235294
+    },
+    "p3|stage=late|repeat=0|overlap=high|stuck=0|facets=available": {
+      "keep": 0.002979027977890909,
+      "facet": 0.0
+    },
+    "p3|stage=late|repeat=0|overlap=high|stuck=1|facets=available": {
+      "keep": 0.0015133048832000004,
+      "facet": 0.009533600000000001
+    },
+    "p3|stage=early|repeat=1|overlap=high|stuck=0|facets=unplanned": {
+      "keep": 0.13097449944018186
+    },
+    "p3|stage=late|repeat=1|overlap=high|stuck=1|facets=unplanned": {
+      "keep": 0.007172307677907693
+    },
+    "p3|stage=late|repeat=0|overlap=low|stuck=0|facets=unplanned": {
+      "keep": 0.004918589193094632,
+      "facet": 0.00335689960128512
+    },
+    "p3|stage=late|repeat=1|overlap=high|stuck=0|facets=unplanned": {
+      "keep": 0.0
+    },
+    "p3|stage=late|repeat=0|overlap=low|stuck=0|facets=exhausted": {
+      "keep": 0.00250477178018153,
+      "facet": 0.0020480000000000003
+    },
+    "p3|stage=late|repeat=1|overlap=high|stuck=0|facets=exhausted": {
+      "keep": 0.0
+    },
+    "p3|stage=late|repeat=1|overlap=low|stuck=0|facets=exhausted": {
+      "facet": 0.0,
+      "keep": 0.004266666624
+    },
+    "p3|stage=early|repeat=1|overlap=high|stuck=0|facets=available": {
+      "keep": 0.01604922963695523
+    },
+    "p3|stage=late|repeat=0|overlap=high|stuck=0|facets=exhausted": {
+      "keep": 0.008000000000000002
+    },
+    "p3|stage=late|repeat=0|overlap=high|stuck=1|facets=exhausted": {
+      "keep": 0.0
+    },
+    "p3|stage=late|repeat=1|overlap=high|stuck=1|facets=available": {
+      "keep": 0.0
+    },
+    "p3|stage=early|repeat=1|overlap=low|stuck=0|facets=exhausted": {
+      "keep": 0.0
+    },
+    "p3|stage=late|repeat=1|overlap=low|stuck=0|facets=unplanned": {
+      "facet": 0.0
+    },
+    "p3|stage=early|repeat=0|overlap=low|stuck=0|facets=exhausted": {
+      "keep": 0.0
+    },
+    "p3|stage=late|repeat=1|overlap=high|stuck=1|facets=exhausted": {
+      "keep": 0.0
+    }
+  },
+  "counterfactual_updates": 61
+}
